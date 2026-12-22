@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sprouts! VR game</title>
+<meta name="claude:search" content="The website for Sprouts!, a multiplayer VR game for Meta Quest by Fortified Studios. Shows how arm-powered movement works, the sewer escape map, the colosseum arena and the lobby, with in-game screenshots. Sandstone and red banner colours with pixel lettering.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;600&family=VT323&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--sand:#f0bd74;--dark:#24110c;--red:#a31414;--cream:#fff0d2;--sewer:#16201a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--sand);color:var(--dark);font:17px/1.55 Rubik,Arial,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%}
+h1,h2,h3{font-family:VT323,"Courier New",monospace;font-weight:400;line-height:1.05;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,5.4vw,52px)}
+h2{font-size:clamp(34px,5vw,50px)}
+h3{font-size:30px}
+p{margin:14px 0 0;max-width:62ch}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.in{max-width:1240px;margin:auto}
+.hero img{width:100%;height:auto}
+.intro{background:var(--red);color:var(--cream)}
+.intro .in{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:20px 48px;align-items:end}
+.tag{font:26px/1.1 VT323,monospace;margin:0;padding:12px 16px;background:var(--cream);color:var(--dark);justify-self:start}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 40px;align-items:center}
+.shot{width:100%;aspect-ratio:16/9;object-fit:cover;border:4px solid var(--dark)}
+.sewer{background:var(--sewer);color:#e8f0dc}
+.sewer .shot{border-color:#000}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 32px;margin-top:32px}
+.pair h3{margin-top:16px}.pair p{margin-top:6px}
+.keys{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:22px 0 0}
+.keys li{font:24px/1 VT323,monospace;padding:9px 14px;color:#160a06}
+.duo{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:28px 40px;align-items:center}
+.lobby{background:#5a2c17;color:var(--cream)}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px 32px;margin:30px 0 0}
+.facts dt{font:30px/1.05 VT323,monospace}.facts dd{margin:6px 0 0}
+footer{background:var(--dark);color:var(--cream)}
+footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 40px}
+footer p{margin:0}
+@media(max-width:760px){.intro .in,.two,.duo{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:520px){.pair,.facts{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header class="hero">
+<picture><source media="(max-width:600px)" srcset="square.jpg"><img src="hero.jpg" width="2000" height="600" alt="Sprouts! Four colourful monkeys in a stone colosseum, one holding up a sword"></picture>
+</header>
+<main>
+<section class="band intro"><div class="in">
+<div><h1>Your arms are your legs</h1>
+<p>Sprouts! is a multiplayer VR game for Meta Quest. Push off the ground, launch off walls and climb your way through a place that's part playground, part nightmare.</p></div>
+<p class="tag">Coming to Meta Quest</p>
+</div></section>
+
+<section class="band"><div class="in duo">
+<img class="shot" src="duel.jpg" alt="First-person view of a sword duel in the arena">
+<div><h2>Fight in the colosseum</h2>
+<p>Take on other players among walls, bumps and parkour. A sword appears somewhere random each time, so get to it first. No sword? You still have your hands.</p></div>
+</div></section>
+
+<section class="band sewer"><div class="in">
+<h2>Escape the sewer</h2>
+<p>Four keys are hidden in the dark. Find them all, unlock the drain in the middle and jump in to get out.</p>
+<ul class="keys"><li style="background:#ef6a5a">Red key</li><li style="background:#f79a3c">Orange key</li><li style="background:#74c95a">Green key</li><li style="background:#6db4ec">Blue key</li></ul>
+<div class="pair">
+<div><img class="shot" src="monster.jpg" alt="A tall monster in a rusty sewer tunnel"><h3>The monster</h3><p>Get too close and it screams, then it runs at you.</p></div>
+<div><img class="shot" src="spider.jpg" alt="A giant spider in the sewer"><h3>The spider</h3><p>It crawls on the walls and the ceiling, so look up.</p></div>
+</div>
+</div></section>
+
+<section class="band"><div class="in duo">
+<img class="shot" src="arena.jpg" alt="Players climbing over stone walls in the arena">
+<div><h2>Climb anything you can reach</h2>
+<p>There's no button for running. Swing your arms to move, push down to jump and grab walls to climb. The faster you push, the further you fly.</p></div>
+</div></section>
+
+<section class="band lobby"><div class="in">
+<div class="duo"><div style="order:2"><h2>Meet up in the lobby</h2>
+<p>Pick a colour, type your name on the computer and head through a portal together.</p></div>
+<img class="shot" src="lobby.jpg" alt="Players gathered in the wooden lobby"></div>
+<dl class="facts">
+<div><dt>Voice chat</dt><dd>Talk to the players near you.</dd></div>
+<div><dt>Private rooms</dt><dd>Share a room code with friends.</dd></div>
+<div><dt>15 colours</dt><dd>Change whenever you like.</dd></div>
+<div><dt>Smooth turning</dt><dd>Turn with the thumbstick.</dd></div>
+</dl>
+</div></section>
+</main>
+<footer class="band"><div class="in">
+<p>Sprouts! is made by Fortified Studios.</p>
+<p>Contains blood, gore, dismemberment and frightening monsters. Not intended for children under 13.</p>
+</div></footer>
+</body>
+</html>
