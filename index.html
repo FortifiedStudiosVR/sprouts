@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Sprouts! VR game</title>
-<meta name="claude:search" content="The website for Sprouts!, a multiplayer VR game for Meta Quest by Fortified Studios. Shows how arm-powered movement works, the sewer escape map, the colosseum arena, the cosy lobby, the haunted garden outside it and the clown in the soft play, with in-game screenshots. Sandstone and red banner colours with pixel lettering.">
+<meta name="claude:search" content="The website for Sprouts!, a multiplayer VR game for Meta Quest by Fortified Studios. Shows how arm-powered movement works, the sewer escape map, the colosseum arena, the cosy lobby and its free grand crown, the haunted garden, the soft play and ball pit, and the dream world with its monsters, with in-game screenshots. Sandstone and red banner colours with pixel lettering.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;600&family=VT323&display=swap" rel="stylesheet">
 <style>
@@ -35,10 +35,13 @@ p{margin:14px 0 0;max-width:62ch}
 .outside{background:#1c0d0d;color:#f0dcd2}.outside .shot{border-color:#000}
 .facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px 32px;margin:30px 0 0}
 .facts dt{font:30px/1.05 VT323,monospace}.facts dd{margin:6px 0 0}
+.dream{background:#121826;color:#dde6f2}.dream .shot{border-color:#000}
+.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.shop{margin-top:44px}
 footer{background:var(--dark);color:var(--cream)}
 footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 40px}
 footer p{margin:0}
-@media(max-width:760px){.intro .in,.two,.duo{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media(max-width:760px){.three{grid-template-columns:minmax(0,1fr)}.intro .in,.two,.duo{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
 @media(max-width:520px){.pair,.facts{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
@@ -79,6 +82,7 @@ footer p{margin:0}
 <div class="duo"><div style="order:2"><h2>Meet up in the lobby</h2>
 <p>A warm wooden house with a crackling fire, soft lamps and calm music. Pick a colour, type your name on the computer, check yourself in the mirror and head through a portal together.</p></div>
 <img class="shot" src="lobby.jpg" alt="Colourful players gathered by the fireplace in the wooden lobby"></div>
+<div class="duo shop"><img class="shot" src="crown.jpg" alt="A jewelled gold crown on a red cushion in the lobby shop"><div><h3>The grand crown is free</h3><p>Pick it up in the lobby shop and everyone in the room will see it on you. Lose your head and you lose the crown too, until you respawn.</p></div></div>
 <dl class="facts">
 <div><dt>Voice chat</dt><dd>Talk to the players near you.</dd></div>
 <div><dt>Private rooms</dt><dd>Share a room code with friends.</dd></div>
@@ -91,11 +95,20 @@ footer p{margin:0}
 <h2>Don't go outside</h2>
 <p>The house is warm. The garden isn't. A black sun hangs in a red sky, ash falls on the graves, and an old music box plays a tune you half remember.</p>
 <div class="pair">
-<div><img class="shot" src="garden.jpg" alt="Players in a foggy graveyard garden with dead trees under a black sun in a red sky"><h3>The garden</h3><p>Dead trees, leaning graves and a door that leads nowhere. Those tall shapes past the fence are looking at you.</p></div>
-<div><img class="shot" src="clown.jpg" alt="A gangly clown crawling through a round hole in a soft play area"><h3>The soft play</h3><p>Three filthy floors of tunnels, slides and nets. The sign says keep out. The clown inside fits through every gap you do.</p></div>
+<div><img class="shot" src="garden.jpg" alt="Players in a foggy graveyard garden with dead trees under a black sun in a red sky"><h3>The garden</h3><p>Dead trees, leaning graves and a door standing on its own. Those tall shapes past the fence are looking at you.</p></div>
+<div><img class="shot" src="clown.jpg" alt="A gangly clown crawling through a round hole in a soft play area"><h3>The soft play</h3><p>Three filthy floors of tunnels, slides and nets. The sign says keep out. The clown inside fits through every gap you do. Jump in the ball pit and you'll fall a long way, into a far bigger one where something is waiting under the balls.</p></div>
 </div>
 </div></section>
-</main>
+
+<section class="band dream"><div class="in">
+<h2>Open the door in the garden</h2>
+<p>The door that stands on its own does lead somewhere. Green hills, blue sky, empty houses, and a whisper asking if this is real. Six old computers are out there. Turn them all on, then find the staircase up into the sky.</p>
+<div class="pair three">
+<div><img class="shot" src="stalker.jpg" alt="A gaunt creature screaming with raised claws on a sunny green hill"><h3>By day</h3><p>The stalker keeps its distance and hides behind anything it can. Until it doesn't.</p></div>
+<div><img class="shot" src="eyeball.jpg" alt="A giant bloodshot eyeball dragging its nerves along a foggy path at night"><h3>By night</h3><p>Fog rolls in and something drags itself along the paths. It can't get inside the houses. Don't meet its gaze.</p></div>
+<div><img class="shot" src="redsky.jpg" alt="Red hills and houses under a sky packed with staring eyes"><h3>When all six are on</h3><p>Sirens. A red world. A sky full of eyes, and a giant made of jagged rock that swallows you whole.</p></div>
+</div>
+</div></section></main>
 <footer class="band"><div class="in">
 <p>Sprouts! is made by Fortified Studios.</p>
 <p>Contains blood, gore, dismemberment and frightening monsters. Not intended for children under 13.</p>
